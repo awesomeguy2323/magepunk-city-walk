@@ -23,6 +23,8 @@ The clouds are simulated. `clouds.py` marches rays through a 3D cloud field, wor
 
 ## 3. The walk
 
+![Walking past the steam carriage](preview.jpg)
+
 The camera is at eye height (1.66 m) with a wide 25 mm lens and moves at 1.38 m/s. Each step adds a small dip, sway and tilt, 1.86 steps a second. Slow drift and look-around are layered on top so it feels handheld.
 
 ## 4. Rendering

@@ -2,7 +2,9 @@
 
 A 13-second, first-person walk through a steampunk and magic city, made entirely from code.
 
-![The street opening onto the plaza](preview.jpg)
+[![A clip of the walk](preview.webp)](magepunk-city-walk.mp4)
+
+**[Watch the full video with sound](magepunk-city-walk.mp4)**
 
 There are no downloaded models, textures, skies, photos or sound recordings, and no image or video generators. Python scripts build the city, Blender's path tracer renders it, and more Python makes the sound.
 
