@@ -1,0 +1,7 @@
+bpy==5.3.0
+numpy
+scipy
+pillow
+OpenEXR
+# Optional, makes the clouds much faster on an NVIDIA GPU:
+# cupy-cuda12x[ctk]
